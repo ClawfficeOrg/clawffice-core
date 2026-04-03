@@ -1,0 +1,20 @@
+{
+  "id": "clawffice-core",
+  "name": "Clawffice Core",
+  "description": "Corporate simulation layer — org structure, agent cosmetics, memory scoping",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "companyName": {
+        "type": "string",
+        "description": "Company name (optional, can also be set via wizard)"
+      },
+      "dataDir": {
+        "type": "string",
+        "description": "Path to org data storage (default: stateDir/clawffice)"
+      }
+    }
+  }
+}
